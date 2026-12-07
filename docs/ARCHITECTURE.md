@@ -149,6 +149,37 @@ Notes tied to source:
   line is spoken by device TTS and the client-side `matchMock` (bigram Dice)
   stands in for the server matcher — the full flow is demoable with no backend.
 
+### How the app decides what you said (learner terms)
+
+After speech recognition, the app compares what you said with every accepted
+way of saying the expected line (and the other suggestions on screen). Each
+comparison gets a similarity score from 0 to 1 — 1 means "exactly the same".
+
+| Your speech sounds like... | Score | What the app does | What you hear |
+|---|---|---|---|
+| A good match for a suggested line | **0.75 or higher** | The conversation advances to the next step | The persona replies and plays the next line |
+| Close, but maybe not quite | **0.55 – 0.75** | The app double-checks with you | A confirmation question: "did you mean ...?" |
+| Something else entirely | **below 0.55** | The step does not advance | A friendly fallback line; try saying it again |
+
+A few details worth knowing:
+
+- **The thresholds are adjustable**, not magic. Deployers tune
+  `AI_LANGUAGE_PARTNER_DIALOGUE_MATCH_THRESHOLD` (default `0.75`) and
+  `AI_LANGUAGE_PARTNER_DIALOGUE_CONFIRM_THRESHOLD` (default `0.55`) in
+  `apps/api/app/dialogue_match.py`. Raising the match threshold makes the app
+  stricter about accepting your speech; lowering it makes the conversation
+  advance more easily.
+- **Special phrases always work.** "Repeat", "hint", "quit", and "slow" (in
+  Japanese and Korean) are recognized before scoring and always do their job —
+  even if the similarity score would have been low.
+- **Mistakes are not lost.** When nothing matches, the app logs what you said
+  to `/v1/dialogue/unmatched`. New accepted phrasings for future pack versions
+  come from exactly these logs, so fallback lines get smarter over time.
+- **Similarity is text-based.** The shipped matcher compares recognized text
+  with the accepted phrasings (after normalizing away things like polite
+  endings and spacing). It is not judging your pronunciation — that is the
+  separate pronunciation-scoring feature.
+
 ---
 
 ## 4. API contract (dialogue-bank + core surface)
