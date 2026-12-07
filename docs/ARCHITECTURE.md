@@ -149,6 +149,103 @@ Notes tied to source:
   line is spoken by device TTS and the client-side `matchMock` (bigram Dice)
   stands in for the server matcher — the full flow is demoable with no backend.
 
+### Mock Mode Indicators (How to Tell Which Mode You're In)
+
+The app and API expose several honest signals so users and contributors can
+always distinguish mock/fallback from real engine mode.
+
+#### 1. Client-Side Badge (DailyTalkScreen)
+
+`apps/mobile/src/screens/DailyTalkScreen.tsx` renders a `Pill` badge:
+
+| Mode | Badge Text | Source |
+|---|---|---|
+| **Mock (default)** | `대화 데모 · 음성은 기기 TTS 예시예요` | `STRINGS.dailyTalk.demoBadge` |
+| **Live (real pack)** | `실시간 · 사전 합성 원어민 음성` | `STRINGS.dailyTalk.liveBadge` |
+
+Controlled by `USE_MOCK` constant (`apps/mobile/src/api/client.ts`):
+- `USE_MOCK = true` (default) → fixture mode, device TTS, `matchMock`
+- `USE_MOCK = false` → live API, pre-synthesized pack audio, server matcher
+
+#### 2. Provider Status Endpoint
+
+`GET /v1/providers/status` returns the **active provider for each role**
+with honest fallback labels:
+
+```json
+{
+  "tts": "voicevox_compat_fallback_edge_tts",
+  "stt": "whisper_cpp_fallback_mock",
+  "matcher": "lexical_ngram_fallback",
+  "llm": "mock",
+  "pronunciation": "mock"
+}
+```
+
+Label format: `{primary}_{fallback_reason}_{fallback_provider}`. Examples:
+
+| Label | Meaning |
+|---|---|
+| `voicevox_compat` | Real AivisSpeech/VOICEVOX engine active |
+| `voicevox_compat_fallback_edge_tts` | Engine down → Edge TTS fallback |
+| `mock` | Default mock provider (deterministic tone / fixed transcript) |
+| `whisper_cpp_fallback_mock` | whisper.cpp missing → mock STT |
+| `openai_stt_fallback_mock` | OpenAI STT failed → mock STT |
+
+#### 3. Voice Gallery Indicators
+
+`apps/mobile/src/screens/VoiceGalleryScreen.tsx` shows:
+
+| Condition | Display |
+|---|---|
+| **Demo mode (mock)** | `실서버 연결 시 30개 이상의 목소리가 표시돼요 (데모 모드에서는 비어 있어요).` |
+| **Live mode** | Full 31-voice catalog with playable samples |
+
+#### 4. Voice Catalog `provider` Field
+
+Each `VoiceCatalogItem` (from `GET /v1/voices`) includes a `provider` field
+indicating how the sample was synthesized: `voicevox_compat`, `edge_tts`,
+`openai_tts`, `elevenlabs_tts`, or `mock`.
+
+#### 5. Matcher Description
+
+`DialogueMatcher.describe()` (`apps/api/app/dialogue_match.py`) returns:
+
+```python
+{
+  "matcherModel": "lexical_ngram_fallback",
+  "runtimeLlmCalls": False,
+  "embeddingModel": None,
+}
+```
+
+- `runtimeLlmCalls: False` = machine-checkable proof of zero-runtime-LLM
+- `matcherModel` identifies the matching strategy (lexical / embedding)
+
+#### 6. Environment Variables
+
+| Variable | Default | Effect |
+|---|---|---|
+| `EXPO_PUBLIC_USE_MOCK_API` | mock | `false` → live API; otherwise fixture mode |
+| `AI_LANGUAGE_PARTNER_STT_PROVIDER` | mock | `whisper_cpp`, `openai`, etc. |
+| `AI_LANGUAGE_PARTNER_TTS_PROVIDER` | mock | `voicevox`, `aivis`, `edge`, `openai`, `elevenlabs` |
+| `AI_LANGUAGE_PARTNER_DIALOGUE_EMBEDDING_MODEL` | unset | Enables embedding matcher path |
+
+#### 7. Contributor Quick Check
+
+```bash
+# Backend provider status
+curl http://localhost:8001/v1/providers/status
+
+# Mobile: toggle mock mode
+# In apps/mobile/src/api/client.ts, change:
+# export const USE_MOCK = false  # for live API testing
+```
+
+> **Design principle**: Every fallback is **labeled honestly** in the provider
+> status and never silent. Users and automated tests can assert
+> `"mock" not in provider_labels` to verify real engine integration.
+
 ---
 
 ## 4. API contract (dialogue-bank + core surface)
