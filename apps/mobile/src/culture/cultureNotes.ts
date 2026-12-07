@@ -581,3 +581,94 @@ export const CULTURE_NOTES: CultureNote[] = [
     jaKo: '슬슬 막차라서요',
   },
 ];
+
+/**
+ * Cultural-safety review examples for contributors.
+ *
+ * These are NOT learner-facing content. They are reference cases for reviewers
+ * to recognize stereotype-prone or context-sensitive wording when editing
+ * culture notes, dialogue variants, or documentation.
+ *
+ * Each example shows a problematic pattern, why it risks stereotyping or
+ * misrepresentation, and a safer alternative framing.
+ */
+export type CulturalSafetyExample = {
+  id: string;
+  category: string;
+  problematic: string;
+  reason: string;
+  safer: string;
+};
+
+export const CULTURAL_SAFETY_EXAMPLES: CulturalSafetyExample[] = [
+  {
+    id: 'cs-01-generalize-all-japanese',
+    category: 'Generalization',
+    problematic: '일본인은 모두 ~한다 / 일본에서는 언제나 ~이다',
+    reason: '전체 인구를 단일 집단으로 묶어 개인차·지역차·세대차를 지웁니다. "많은 일본인이", "일반적으로", "도쿄에서는" 등 한정어를 쓰세요.',
+    safer: '많은 일본인이 ~하는 경향이 있다 / 도쿄 등 대도시에서는 ~하는 경우가 많다',
+  },
+  {
+    id: 'cs-02-honne-tatemae-as-deception',
+    category: '표현',
+    problematic: '혼네/다테마에는 일본인의 이중성·위선을 보여준다',
+    reason: '갈등 회피·관계 유지라는 사회적 기능을 "위선"으로 단정하면 문화적 편견을 강화합니다. 기능적 관점에서 설명하세요.',
+    safer: '혼네(본음)와 다테마에(건전)는 상대를 배려해 부드럽게 돌려 말하는 사회적 기술이다',
+  },
+  {
+    id: 'cs-03-omotenashi-as-servility',
+    category: '직장·서비스',
+    problematic: '오모테나시(おもてなし)는 종속적인 서비스 정신이다',
+    reason: '상호 존중·세심한 배려라는 본래 의미가 "굴종"으로 왜곡됩니다. "고객 입장에서 미리 챙기는 세심함"으로 풀어쓰세요.',
+    safer: '오모테나시는 상대 필요를 미리 헤아려 준비하는 세심한 배려 문화다',
+  },
+  {
+    id: 'cs-04-gendered-language-rigid',
+    category: '표현',
+    problematic: '여성은 ~말투를 써야 한다 / 남성은 ~말투를 써야 한다',
+    reason: '실제로는 연령·직장·친밀도에 따라 남녀 구분이 흐려지고 있습니다. "전통적으로 ~했지만 요즘은 다양하다"로 표현하세요.',
+    safer: '전통적으로 여성어/남성어 구분이 있었으나, 현대에는 연령·상황에 따라 자유롭게 섞어 쓴다',
+  },
+  {
+    id: 'cs-05-age-hierarchy-absolute',
+    category: '직장·인사',
+    problematic: '일본은 나이가 많으면 무조건 윗사람이다',
+    reason: '직장에서는 입사 연차·직책이 우선이고, 친구 사이엔 나이를 묻지 않는 경우도 많습니다. "상황에 따라 다르다"는 전제를 두세요.',
+    safer: '직장에서는 입사 순서·직책이 우선이고, 사적인 자리에서는 나이를 의식하지 않는 경우도 많다',
+  },
+  {
+    id: 'cs-06-gift-obligation-burden',
+    category: '선물',
+    problematic: '일본은 선물 받으면 반드시 비싼 답례를 해야 해서 부담스럽다',
+    reason: '답례(お返し)는 금액보다 "마음(気持ち)"을 중시하며, 반값~3분의 1(半返し)이 관례입니다. "부담"보다 "관계 유지의 관례"로 프레임하세요.',
+    safer: '답례는 받은 것의 절반~3분의 1 정도(半返し)가 기준이며, 금액보다 마음을 전하는 것이 핵심이다',
+  },
+  {
+    id: 'cs-07-tattoo-ban-as-discrimination',
+    category: '생활',
+    problematic: '문신(타투)이 있으면 온천·수영장 출입 금지는 차별이다',
+    reason: '야쿠자 연상이라는 역사적 배경이 있으며, 최근엔 방수 스티커·개인탕·타투 친화 시설이 늘고 있습니다. 맥락과 변화 모두 언급하세요.',
+    safer: '야쿠자 연상 탓에 제한이 있었으나, 최근 방수 스티커 허용·개인탕·타투 친화 시설이 늘고 있다',
+  },
+  {
+    id: 'cs-08-food-slurp-as-rude',
+    category: '식사',
+    problematic: '면 소리 내어 먹기는 예의 없다 / 일본인만 하는 특이한 행동이다',
+    reason: '면류에서 소리 내기는 "맛있게 먹는다"는 긍정 신호이며, 중국·한국 일부 지역에서도 면 먹을 때 소리가 납니다. "면류 한정·긍정 의미"를 명시하세요.',
+    safer: '라멘·소바 등 면류는 소리를 내며 먹는 것이 맛있게 먹는다는 긍정 신호로 통한다 (밥·반찬은 해당 안 됨)',
+  },
+  {
+    id: 'cs-09-nomikai-as-forced-drinking',
+    category: '직장',
+    problematic: '노미카이(회식)는 강제 음주 문화다 / 빠지면 불이익이다',
+    reason: '최근 알코올 하라스먼트(アルハラ) 인식이 확산돼 1차만 참석·불참 선택권이 보장되는 추세입니다. "변화 중"을 반드시 병기하세요.',
+    safer: '전통적으로 팀 결속 자리로 여겨졌으나, 현재는 알코올 하라스먼트 방지·1차만 참석 등 선택권 보장 흐름으로 변화 중이다',
+  },
+  {
+    id: 'cs-10-regional-difference-as-monolith',
+    category: '대중교통·생활',
+    problematic: '일본에서는 ~한다 (도쿄 기준만으로 전국 일반화)',
+    reason: '간사이(오사카)·규슈·홋카이도 등 지역별로 에스컬레이터 줄서기·방언·음식 문화가 다릅니다. "도쿄 등 동일본에서는 ~하지만 오사카 등 서일본에서는 ~한다"로 대비하세요.',
+    safer: '도쿄 등 동일본은 왼쪽에 서고, 오사카 등 서일본은 오른쪽에 선다 (지역차 있음)',
+  },
+];
