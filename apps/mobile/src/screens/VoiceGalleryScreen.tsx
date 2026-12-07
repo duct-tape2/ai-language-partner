@@ -105,7 +105,12 @@ export function VoiceGalleryScreen({ app }: { app: AppController }) {
 
           {filter !== 'all' && (
             <Fade delay={60}>
-              <Button title={STRINGS.voiceGallery.previewPersona(filter)} onPress={() => previewPersona(filter)} color={personaColor(filter)} />
+              <Button
+                title={STRINGS.voiceGallery.previewPersona(filter)}
+                onPress={() => previewPersona(filter)}
+                color={personaColor(filter)}
+                accessibilityLabel={`${personaName(filter)} 목소리 미리듣기`}
+              />
             </Fade>
           )}
 
@@ -113,7 +118,12 @@ export function VoiceGalleryScreen({ app }: { app: AppController }) {
             const active = playingId === v.voiceId;
             return (
               <Fade key={v.voiceId} delay={Math.min(200, 60 + i * 10)}>
-                <Pressable onPress={() => playSample(v)} accessibilityRole="button">
+                <Pressable
+                  onPress={() => playSample(v)}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${v.characterName} ${v.styleName} 목소리 들어보기`}
+                  accessibilityState={{ busy: active }}
+                >
                   <Card style={active ? { borderColor: theme.colors.accent, borderWidth: 1.5 } : undefined}>
                     <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                       <View style={{ flex: 1 }}>
