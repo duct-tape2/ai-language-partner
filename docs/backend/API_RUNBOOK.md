@@ -62,6 +62,90 @@ Expected `spokenText`:
 今日めっちゃ疲れた。
 ```
 
+## Daily Talk (dialogue-bank) smoke test
+
+The Daily Talk surface is separate from the legacy `/v1/conversations` coaching
+endpoint above. These examples cover every dialogue-bank route: pack list,
+pack download, match, unmatched logging, voice catalog, and provider status.
+
+List available packs:
+
+```bash
+curl http://localhost:8000/v1/dialogue/packs
+```
+
+Expected shape (bare array, one entry per persona version):
+
+```json
+[
+  {
+    "personaId": "yui",
+    "packVersion": "v1",
+    "sizeBytes": 5242880,
+    "topics": ["food_order", "greetings_intro", "hobbies", "today", "weather_seasons"],
+    "levels": ["N4", "N5"],
+    "scenarioCount": 10,
+    "lineCount": 75,
+    "audioCount": 75,
+    "variantCount": 960
+  }
+]
+```
+
+Download a pack (zip; this is what the mobile app fetches):
+
+```bash
+curl -o yui-v1.zip http://localhost:8000/v1/dialogue/packs/yui/v1.zip
+file yui-v1.zip   # Zip archive data
+```
+
+Score an utterance against the current node's candidate lines. `candidateLineIds`
+are the `lineId`s of the choices the mobile runner is currently showing
+(response shape: `{ tier, matchedLineId, score, confirmLineId, globalIntent, latencyMs }`):
+
+```bash
+curl -X POST http://localhost:8000/v1/dialogue/match \
+  -H 'Content-Type: application/json' \
+  -d '{
+        "personaId": "yui",
+        "packVersion": "v1",
+        "utterance": "こんにちは",
+        "candidateLineIds": ["yui_greetings_intro_n5_u01a", "yui_greetings_intro_n5_u01b"],
+        "globalIntents": true
+      }'
+```
+
+Log a missed utterance (fire-and-forget from the app; returns `202`). These rows
+are what `authoring/weekly_expand.py` folds back into future pack versions:
+
+```bash
+curl -i -X POST http://localhost:8000/v1/dialogue/unmatched \
+  -H 'Content-Type: application/json' \
+  -H 'X-Learner-Id: local-dev' \
+  -d '{
+        "personaId": "yui",
+        "packVersion": "v1",
+        "nodeId": "yui_greetings_intro_n5_node_01",
+        "utterance": "こんばんは",
+        "sttConfidence": 0.92
+      }'
+```
+
+List the prebuilt voice catalog (31 voices; `sampleUrl` points at
+`/v1/voices/samples/{voiceId}.wav`):
+
+```bash
+curl http://localhost:8000/v1/voices
+curl -o sample.wav http://localhost:8000/v1/voices/samples/voicevox_metan_normal.wav
+```
+
+Confirm which provider is actually active for each role — fallbacks are labeled
+honestly (see "Provider adapters" below):
+
+```bash
+curl http://localhost:8000/v1/providers/status
+```
+
 ## Implemented endpoints
 
 ```text
