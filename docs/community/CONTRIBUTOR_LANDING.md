@@ -115,6 +115,30 @@ The Daily Talk path avoids runtime LLM/API calls. Learner audio is transcribed
 locally, matched against reviewed dialogue-bank lines, and answered with local
 TTS assets. Contributions should preserve that local-first design.
 
+## Cultural Note Review Checklist
+
+When editing culture notes (`apps/mobile/src/culture/cultureNotes.ts`), dialogue
+variants (`packs/*/variants.csv`), or learner-facing documentation, use this
+checklist to avoid stereotype-prone or context-insensitive wording.
+
+### Before Submitting a PR
+
+- [ ] **No universal generalizations** — Avoid "일본인은 모두 ~한다", "일본에서는 언제나 ~이다". Use "많은 일본인이", "일반적으로", "도쿄 등 대도시에서는" etc.
+- [ ] **No "deception" framing for honne/tatemae** — Frame as social skill (conflict avoidance, relationship maintenance), not "위선" or "이중성".
+- [ ] **Omotenashi ≠ servility** — Describe as "세심한 배려·상호 존중", not "종속적 서비스".
+- [ ] **Gendered language not rigid** — Note "전통적으로 ~했으나 현대에는 연령·상황 따라 다양함".
+- [ ] **Age hierarchy not absolute** — Clarify "직장에서는 입사 순서·직책 우선, 사적으론 나이 의식 안 할 수도 있음".
+- [ ] **Gift obligation not burden** — "답례는 절반~3분의 1(半返し) 기준, 금액보다 마음(気持ち) 중시".
+- [ ] **Tattoo ban context + change** — Mention historical yakuza association AND recent changes (방수 스티커, 개인탕, 타투 친화 시설).
+- [ ] **Food slurp = positive (noodles only)** — "면류 한정, 맛있게 먹는 긍정 신호" (밥·반찬은 해당 안 됨).
+- [ ] **Nomikai changing** — "전통적 팀 결속 자리이나, 알코올 하라스먼트 방지·1차만 참석 등 선택권 보장 추세".
+- [ ] **Regional differences explicit** — "도쿄(동일본) vs 오사카(서일본) 대비" for escalator, dialect, food culture.
+
+### Reference
+
+See `apps/mobile/src/culture/cultureNotes.ts` → `CULTURAL_SAFETY_EXAMPLES` for 10
+detailed problematic → safer rewrite pairs.
+
 ## What Makes a Contribution Useful
 
 Choose a focused issue that improves the learner experience or makes the
