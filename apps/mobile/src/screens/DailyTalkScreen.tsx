@@ -341,7 +341,13 @@ export function DailyTalkScreen({ app }: { app: AppController }) {
             color={color}
             disabled={packState === 'downloading'}
           />
-          {packState === 'error' && <Muted>대화 팩을 불러오지 못했어요. 다시 시도해주세요.</Muted>}
+          {packState === 'downloading' && <Muted style={{ marginTop: 8 }}>{STRINGS.dailyTalk.loadingDetail}</Muted>}
+          {packState === 'error' && (
+            <View style={{ marginTop: 8, flexDirection: 'row', gap: 8 }}>
+              <Muted style={{ flex: 1 }}>{STRINGS.dailyTalk.errorLoad}</Muted>
+              <Button title={STRINGS.dailyTalk.errorRetry} onPress={start} color={color} />
+            </View>
+          )}
         </Fade>
       </View>
     );
