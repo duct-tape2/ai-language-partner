@@ -75,7 +75,7 @@
           "nodeId": "yui_greetings_intro_n5_node_04",
           "assistantLineId": "yui_greetings_intro_n5_a04",
           "assistantText": "勉強していることを伝えましょう。 いっしょに言ってみよ。",
-          "assistantKo": "공부 중이라는 말을 전해요.",
+          "assistantKo": "공부하고 있다는 말을 해요.",
           "choices": [
             {
               "lineId": "yui_greetings_intro_n5_u04a",
@@ -95,7 +95,7 @@
           "nodeId": "yui_greetings_intro_n5_node_05",
           "assistantLineId": "yui_greetings_intro_n5_a05",
           "assistantText": "相手に会えてうれしい気持ちを足します。 いっしょに言ってみよ。",
-          "assistantKo": "만나서 반가운 마음을 더해요.",
+          "assistantKo": "만나서 반가운 마음을 표현해요.",
           "choices": [
             {
               "lineId": "yui_greetings_intro_n5_u05a",
@@ -145,7 +145,7 @@
           "nodeId": "yui_greetings_intro_n4_node_01",
           "assistantLineId": "yui_greetings_intro_n4_a01",
           "assistantText": "自己紹介に理由を一つ足しましょう。 いっしょに言ってみよ。",
-          "assistantKo": "자기소개에 이유를 하나 더해요.",
+          "assistantKo": "자기소개에 이유를 하나 추가해요.",
           "choices": [
             {
               "lineId": "yui_greetings_intro_n4_u01a",
@@ -295,7 +295,7 @@
           "nodeId": "yui_today_n5_node_02",
           "assistantLineId": "yui_today_n5_a02",
           "assistantText": "したことを一つ足します。 いっしょに言ってみよ。",
-          "assistantKo": "한 일을 하나 더해요.",
+          "assistantKo": "한 일을 하나 추가해요.",
           "choices": [
             {
               "lineId": "yui_today_n5_u02a",
@@ -465,7 +465,7 @@
           "nodeId": "yui_today_n4_node_04",
           "assistantLineId": "yui_today_n4_a04",
           "assistantText": "相手に聞き返します。 いっしょに言ってみよ。",
-          "assistantKo": "상대에게 되물어요.",
+          "assistantKo": "상대에게 다시 물어봐요.",
           "choices": [
             {
               "lineId": "yui_today_n4_u04a",
@@ -575,7 +575,7 @@
           "nodeId": "yui_food_order_n5_node_03",
           "assistantLineId": "yui_food_order_n5_a03",
           "assistantText": "数を言います。 いっしょに言ってみよ。",
-          "assistantKo": "수량을 말해요.",
+          "assistantKo": "개수를 말해요.",
           "choices": [
             {
               "lineId": "yui_food_order_n5_u03a",
@@ -595,7 +595,7 @@
           "nodeId": "yui_food_order_n5_node_04",
           "assistantLineId": "yui_food_order_n5_a04",
           "assistantText": "苦手な味を伝えます。 いっしょに言ってみよ。",
-          "assistantKo": "싫어하는 맛을 전해요.",
+          "assistantKo": "싫어하는 맛을 말해요.",
           "choices": [
             {
               "lineId": "yui_food_order_n5_u04a",
@@ -615,18 +615,18 @@
           "nodeId": "yui_food_order_n5_node_05",
           "assistantLineId": "yui_food_order_n5_a05",
           "assistantText": "おすすめを聞きます。 いっしょに言ってみよ。",
-          "assistantKo": "추천을 물어요.",
+          "assistantKo": "추천 메뉴를 물어봐요.",
           "choices": [
             {
               "lineId": "yui_food_order_n5_u05a",
               "text": "おすすめは何ですか",
-              "ko": "추천은 무엇인가요",
+              "ko": "추천 메뉴가 뭐예요?",
               "nextNodeId": "yui_food_order_n5_node_06"
             },
             {
               "lineId": "yui_food_order_n5_u05b",
               "text": "人気のメニューはどれですか",
-              "ko": "인기 메뉴는 어느 것인가요",
+              "ko": "인기 메뉴는 어떤 거예요?",
               "nextNodeId": "yui_food_order_n5_node_06"
             }
           ]
@@ -705,7 +705,7 @@
           "nodeId": "yui_food_order_n4_node_03",
           "assistantLineId": "yui_food_order_n4_a03",
           "assistantText": "アレルギーを伝えます。 いっしょに言ってみよ。",
-          "assistantKo": "알레르기를 전해요.",
+          "assistantKo": "알레르기가 있다고 말해요.",
           "choices": [
             {
               "lineId": "yui_food_order_n4_u03a",
@@ -725,7 +725,7 @@
           "nodeId": "yui_food_order_n4_node_04",
           "assistantLineId": "yui_food_order_n4_a04",
           "assistantText": "待ち時間を聞きます。 いっしょに言ってみよ。",
-          "assistantKo": "대기 시간을 물어요.",
+          "assistantKo": "대기 시간을 물어봐요.",
           "choices": [
             {
               "lineId": "yui_food_order_n4_u04a",
@@ -855,7 +855,7 @@
           "nodeId": "yui_hobbies_n5_node_04",
           "assistantLineId": "yui_hobbies_n5_a04",
           "assistantText": "頻度を足します。 いっしょに言ってみよ。",
-          "assistantKo": "빈도를 더해요.",
+          "assistantKo": "빈도를 나타내요.",
           "choices": [
             {
               "lineId": "yui_hobbies_n5_u04a",
@@ -875,7 +875,7 @@
           "nodeId": "yui_hobbies_n5_node_05",
           "assistantLineId": "yui_hobbies_n5_a05",
           "assistantText": "相手にも聞きます。 いっしょに言ってみよ。",
-          "assistantKo": "상대에게도 물어요.",
+          "assistantKo": "상대에게도 물어봐요.",
           "choices": [
             {
               "lineId": "yui_hobbies_n5_u05a",
@@ -1155,7 +1155,7 @@
           "nodeId": "yui_weather_seasons_n5_node_06",
           "assistantLineId": "yui_weather_seasons_n5_a06",
           "assistantText": "明日の天気を聞きます。 いっしょに言ってみよ。",
-          "assistantKo": "내일 날씨를 물어요.",
+          "assistantKo": "내일 날씨를 물어봐요.",
           "choices": [
             {
               "lineId": "yui_weather_seasons_n5_u06a",
@@ -1245,7 +1245,7 @@
           "nodeId": "yui_weather_seasons_n4_node_04",
           "assistantLineId": "yui_weather_seasons_n4_a04",
           "assistantText": "注意を伝えます。 いっしょに言ってみよ。",
-          "assistantKo": "주의를 전해요.",
+          "assistantKo": "주의할 점을 말해요.",
           "choices": [
             {
               "lineId": "yui_weather_seasons_n4_u04a",
@@ -1265,7 +1265,7 @@
           "nodeId": "yui_weather_seasons_n4_node_05",
           "assistantLineId": "yui_weather_seasons_n4_a05",
           "assistantText": "相手の地域を聞きます。 いっしょに言ってみよ。",
-          "assistantKo": "상대 지역을 물어요.",
+          "assistantKo": "상대의 지역을 물어봐요.",
           "choices": [
             {
               "lineId": "yui_weather_seasons_n4_u05a",
