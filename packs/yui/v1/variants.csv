@@ -387,34 +387,34 @@ yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラー
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンをください。,라멘을 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンください,라멘을 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンをお願いします,라멘을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,라멘을 주세요,라멘을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンをください 6,라멘을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンをください 7,라멘을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンをください 8,라멘을 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンが食べたいです,라멘을 먹고 싶어요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンにします,라멘으로 할게요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンがいいです,라멘이 좋아요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01a,ラーメンを一つお願いします,라멘 하나 부탁합니다,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをください,이것을 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをください。,이것을 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これください,이것을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをお願いします,이것을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,이것을 주세요,이것을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをください 6,이것을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをください 7,이것을 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをください 8,이것을 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをお願いします,이것을 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これにします,이걸로 할게요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これが食べたいです,이것을 먹고 싶어요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,これをお願いします。,이것을 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_01,yui_food_order_n5_u01b,はい、これにします,"네, 이걸로 할게요",choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をお願いします,물을 부탁합니다,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をお願いします。,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をお願いし,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水お願いします,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をください,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,물을 부탁합니다,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をお願いします 7,물을 부탁합니다,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水をお願いします 8,물을 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,お水をください,물을 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水がほしいです,물이 필요해요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,お水ください,물을 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,水でいいです,물로 괜찮아요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,お水をお願いします,물을 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02a,冷たい水をください,차가운 물을 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をください,차를 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をください。,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶ください,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をお願いします,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,차를 주세요,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をください 6,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をください 7,차를 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をください 8,차를 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶ください,차 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶をお願いします,차를 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶がいいです,차가 좋아요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶にします,차로 할게요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,温かいお茶をください,따뜻한 차를 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_02,yui_food_order_n5_u02b,お茶を一つお願い합니다,차 하나 부탁합니다,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_03,yui_food_order_n5_u03a,一つください,하나 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_03,yui_food_order_n5_u03a,一つください。,하나 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_03,yui_food_order_n5_u03a,一つお願いします,하나 주세요,choice
@@ -434,19 +434,19 @@ yui,v1,yui_food_order_n5,yui_food_order_n5_node_03,yui_food_order_n5_u03b,二つ
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください,맵게 하지 말아 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください。,맵게 하지 말아 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでお願いします,맵게 하지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,맵게 하지 말아 주세요,맵게 하지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください 5,맵게 하지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください 6,맵게 하지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください 7,맵게 하지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないでください 8,맵게 하지 말아 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛いのは苦手です,매운 것은 잘 못 먹어요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛さは控えめでお願いします,매운맛은 약하게 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛くしないで,맵게 하지 마세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,甘めにしてください,달게 해 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04a,辛いのはちょっと苦手です,매운 것은 조금 못 먹어요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでください,파는 넣지 말아 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでください。,파는 넣지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎ入れないでください,파는 넣지 말아 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎ入れないでください,파 넣지 말아 주세요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでお願いします,파는 넣지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,파는 넣지 말아 주세요,파는 넣지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでください 6,파는 넣지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでください 7,파는 넣지 말아 주세요,choice
-yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは入れないでください 8,파는 넣지 말아 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎ抜きでお願いします,파는 빼고 부탁합니다,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎは嫌いです,파는 싫어해요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎなしでお願いします,파는 빼고 주세요,choice
+yui,v1,yui_food_order_n5,yui_food_order_n5_node_04,yui_food_order_n5_u04b,ねぎはちょっと苦手です,파는 조금 못 먹어요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_05,yui_food_order_n5_u05a,おすすめは何ですか,추천은 무엇인가요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_05,yui_food_order_n5_u05a,おすすめは何ですか。,추천은 무엇인가요,choice
 yui,v1,yui_food_order_n5,yui_food_order_n5_node_05,yui_food_order_n5_u05a,おすすめは何か,추천은 무엇인가요,choice
