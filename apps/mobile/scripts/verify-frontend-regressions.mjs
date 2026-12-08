@@ -119,4 +119,28 @@ for (const label of forbiddenSettingsLabels) {
   assert.equal(settingsSource.includes(label), false, `Hardcoded Settings label still present: ${label}`);
 }
 
+// Daily Talk controls expose useful labels for screen readers (issue #38): the
+// shared Button labels itself from its visible title, the mic button's title
+// switches with the listening state, and the suggested-reply chips carry a
+// flat accessibilityLabel plus a hint about the long-press translation.
+const dailyTalkSource = readFileSync(join(root, 'src/screens/DailyTalkScreen.tsx'), 'utf8');
+const componentsSource = readFileSync(join(root, 'src/components.tsx'), 'utf8');
+
+assert.match(componentsSource, /accessibilityLabel=\{(?:label \?\? )?title\}/, 'shared Button must label itself from its visible title');
+assert.match(
+  dailyTalkSource,
+  /title=\{status === 'listening' \? STRINGS\.dailyTalk\.micStop : STRINGS\.dailyTalk\.mic\}/,
+  'mic button title must switch with the listening state',
+);
+assert.match(dailyTalkSource, /accessibilityLabel=\{STRINGS\.dailyTalk\.suggestedReply\(candidate\.text\)\}/, 'suggested-reply chip must carry a flat accessibility label');
+assert.match(dailyTalkSource, /accessibilityHint=\{STRINGS\.dailyTalk\.suggestHint\}/, 'suggested-reply chip must hint at the long-press translation');
+for (const locale of ['ko', 'zh-Hant']) {
+  setUiLocale(locale);
+  const rendered = STRINGS.dailyTalk.suggestedReply('テスト');
+  assert.equal(typeof rendered, 'string', `dailyTalk.suggestedReply missing for ${locale}`);
+  assert.ok(rendered.includes('テスト'), `dailyTalk.suggestedReply must include the reply text for ${locale}`);
+  assert.equal(typeof STRINGS.dailyTalk.suggestHint, 'string', `dailyTalk.suggestHint missing for ${locale}`);
+}
+setUiLocale('zh-Hant');
+
 console.log('PASS: frontend regression guards passed.');
