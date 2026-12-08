@@ -220,7 +220,7 @@ def embedding_for(text: str, size: int = 16) -> list[float]:
 
 def persona_line(persona_id: str, base_ja: str) -> str:
     if persona_id == "yui":
-        return base_ja + " いっしょに言ってみよ。"
+        return base_ja + " いっしょに言ってみましょう。"
     if persona_id == "haruka":
         return base_ja + " ゆっくり正確に確認しましょう。"
     return base_ja + " いい感じに決めよう。"
