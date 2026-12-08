@@ -104,8 +104,8 @@ const STRINGS_KO = {
     planBasic: '베이직',
     planPlus: '플러스',
     planPro: '프로',
-    premiumVoices: '프리미엄 보이스 사용 가능',
-    basicVoices: '기본 보이스',
+    premiumVoices: '프리미엄 목소리 사용 가능',
+    basicVoices: '기본 목소리',
     demoVoiceLine: '음성 기능은 현재 데모로 제공돼요',
     socialPrivacy: '소셜 · 개인정보',
     saving: '저장 중...',
@@ -136,7 +136,7 @@ const STRINGS_KO = {
   onboarding: {
     welcome: '시로쿠마와 일본어 말하기',
     welcomeSub: '하루 5문장, 듣고 따라 말하면 오늘 학습 끝',
-    demoNotice: '현재 체험판에서는 음성 인식·대화 결과가 예시로 제공됩니다.',
+    demoNotice: '현재 체험판에서는 음성 인식·대화 결과가 예시로 제공돼요.',
     pickPartner: '먼저 연습 파트너를 골라요',
     levelTitle: '지금 일본어, 어느 정도예요?',
     // Tuple type: forces every locale table to provide exactly 4 level labels.
