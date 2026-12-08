@@ -469,6 +469,10 @@ function ChipJa({ candidate, color, onPress }: { candidate: Candidate; color: st
       onPress={onPress}
       onLongPress={() => setKo((v) => !v)}
       accessibilityRole="button"
+      // A flat label reads better than the ruby-token content, and the
+      // long-press reveal is invisible to screen readers without a hint (#38).
+      accessibilityLabel={STRINGS.dailyTalk.suggestedReply(candidate.text)}
+      accessibilityHint={STRINGS.dailyTalk.suggestHint}
       style={{ backgroundColor: theme.colors.chip, borderColor: color, borderWidth: 1, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 8, marginRight: 8, marginBottom: 8 }}
     >
       <FuriganaTokens tokens={[{ b: candidate.text }]} size={17} color={theme.colors.text} />
