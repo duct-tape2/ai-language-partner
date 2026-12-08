@@ -154,6 +154,10 @@ The product owner ruled out runtime LLM/API calls for three reasons: **cost, mai
 
 Because the app holds the conversation state (which scene/node the learner is in) and the server is a thin STT + match layer, the backend scales to many concurrent users. The learner-facing UX wins: replies land in **under a second**, dialogue is always native-review quality (zero hallucination), and the UI can show **suggested-reply chips** — the things you *can* say in the current scene — so beginners never freeze up.
 
+A neutral comparison of this design with runtime-LLM chatbot tutors, including
+the trade-offs both ways, is in
+[`docs/DIALOGUE_BANK_VS_CHATBOT.md`](docs/DIALOGUE_BANK_VS_CHATBOT.md).
+
 **What the learner gets**
 - Pre-authored, native-reviewed **dialogue bank** across persona × topic × JLPT level.
 - **Local whisper.cpp STT** (ggml-medium, Metal/CPU, ffmpeg 16 kHz normalization) — no cloud STT.
