@@ -65,6 +65,7 @@ export function ListeningScreen({ app }: { app: AppController }) {
           <Pressable
             onPress={() => app.speak(item.ja)}
             accessibilityRole="button"
+            accessibilityLabel="탭해서 다시 듣기"
             style={{ width: 96, height: 96, borderRadius: 48, backgroundColor: color, alignItems: 'center', justifyContent: 'center' }}
           >
             <Icon name="speaker" size={40} color={'#fff'} />

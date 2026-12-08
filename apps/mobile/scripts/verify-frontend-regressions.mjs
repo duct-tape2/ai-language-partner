@@ -119,4 +119,68 @@ for (const label of forbiddenSettingsLabels) {
   assert.equal(settingsSource.includes(label), false, `Hardcoded Settings label still present: ${label}`);
 }
 
+// Accessibility guard: every TouchableOpacity / Pressable that can be tapped
+// must expose a name to a screen reader - either an explicit
+// accessibilityLabel (or aria-label), or a visible Text child RN can read.
+// Deliberately hidden controls (importantForAccessibility /
+// accessibilityElementsHidden) are exempt, and so are containers that render
+// a <Text> child. Icon-only buttons are the usual offender (#48).
+function scanAccessibilityLabels() {
+  const srcDir = join(root, 'src');
+  const files = [];
+  const collect = (dir) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) collect(full);
+      else if (name.endsWith('.tsx')) files.push(full);
+    }
+  };
+  collect(srcDir);
+
+  const offenders = [];
+  const interactive = /<(TouchableOpacity|Pressable)\b/;
+  for (const file of files) {
+    const source = readFileSync(file, 'utf8');
+    let match;
+    const pattern = new RegExp(interactive.source, 'g');
+    while ((match = pattern.exec(source)) !== null) {
+      const tagEnd = source.indexOf('>', match.index);
+      if (tagEnd === -1) continue;
+      const tagText = source.slice(match.index, tagEnd + 1);
+      if (tagText.trimEnd().endsWith('/>')) {
+        const labeled = /accessibilityLabel|aria-label/.test(tagText);
+        const hidden = /importantForAccessibility|accessibilityElementsHidden/.test(tagText);
+        if (!labeled && !hidden) {
+          offenders.push(`${file}: ${source.slice(0, match.index).split('\n').length} (self-closing <${match[1]} without accessibilityLabel)`);
+        }
+        continue;
+      }
+      // Block form: find the matching closing tag, then look for a name.
+      const depthRe = new RegExp(`<${match[1]}\\b|</${match[1]}>`, 'g');
+      depthRe.lastIndex = tagEnd + 1;
+      let depth = 1;
+      let blockEnd = -1;
+      let m2;
+      while ((m2 = depthRe.exec(source)) !== null) {
+        depth += m2[0].startsWith('</') ? -1 : 1;
+        if (depth === 0) {
+          blockEnd = m2.index + m2[0].length;
+          break;
+        }
+      }
+      if (blockEnd === -1) continue;
+      const block = source.slice(match.index, blockEnd);
+      const labeled = /accessibilityLabel|aria-label/.test(block);
+      const hasTextChild = /<Text\b[^>]*>\s*\S/.test(block) || /<Text\b[^>]*\/>/.test(block);
+      const hidden = /importantForAccessibility|accessibilityElementsHidden/.test(block);
+      if (!labeled && !hasTextChild && !hidden) {
+        offenders.push(`${file}: ${source.slice(0, match.index).split('\n').length} (<${match[1]} without accessibilityLabel or Text child)`);
+      }
+    }
+  }
+  assert.equal(offenders.length, 0, `Unlabeled tappable controls found:\n  ${offenders.join('\n  ')}`);
+}
+
+scanAccessibilityLabels();
+
 console.log('PASS: frontend regression guards passed.');
