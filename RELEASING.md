@@ -46,3 +46,36 @@ release.
 Release notes are maintained on the corresponding GitHub Release page. Security
 reporting, response targets, and disclosure guidance are documented in
 [`SECURITY.md`](SECURITY.md).
+
+## Checklist: Source Release Versus Generated Voice Asset Release
+
+Dialogue packs ship in two layers that are released separately: the
+reviewable sources in Git, and the generated assets built from them (the
+`audio/*.wav` files each `manifest.json` references, plus preview bundles
+such as the web demo). Keep the two lists apart; a generated-asset release
+always names the source release it was built from.
+
+### Source release (reviewed by hand)
+
+- [ ] `packs/*/*/story.json`, `manifest.json` and `variants.csv` pass
+      `python scripts/verify_dialogue_pack_sources.py` on the release commit.
+- [ ] Persona, pack version, topics and levels agree across the three source
+      files, and the manifest counts match the actual content.
+- [ ] `packVersion` was bumped when any source line changed, so every
+      generated asset can be traced to one pack version.
+- [ ] The Git tag points at the exact reviewed commit and the release notes
+      list the packs whose sources changed.
+
+### Generated voice asset release (built from a named source release)
+
+- [ ] Assets were generated from one commit named in the release notes; no
+      asset is published from an untagged working tree.
+- [ ] The manifest's audio entries match the files actually shipped (count
+      and paths).
+- [ ] Every downloadable asset carries a SHA-256 checksum, per the release
+      requirements above.
+- [ ] Preview-only assets are marked as prereleases and never described as
+      stable or app-store-ready builds.
+- [ ] If the sources changed after generation, the assets were regenerated
+      before publishing instead of being patched by hand.
+
