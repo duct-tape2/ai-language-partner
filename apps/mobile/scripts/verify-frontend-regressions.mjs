@@ -119,4 +119,22 @@ for (const label of forbiddenSettingsLabels) {
   assert.equal(settingsSource.includes(label), false, `Hardcoded Settings label still present: ${label}`);
 }
 
+// Screen registry: the bottom-tab labels must stay distinct, so a screen
+// reader can tell two tabs apart. Checked per UI locale, because a
+// translation can collide even when the Korean source does not (#17).
+const tabRegistry = [...appSource.matchAll(/case '([a-z]+)':\s*\n\s*return STRINGS\.common\.([A-Za-z0-9_]+);/g)];
+assert.equal(tabRegistry.length, 5, `screen registry: expected 5 tab label cases, found ${tabRegistry.length}`);
+for (const locale of ['ko', 'zh-Hant']) {
+  setUiLocale(locale);
+  const byLabel = new Map();
+  for (const [screen, strKey] of tabRegistry.map((m) => [m[1], m[2]])) {
+    const label = STRINGS.common[strKey];
+    assert.equal(typeof label, 'string', `screen registry: missing common.${strKey}`);
+    const previous = byLabel.get(label);
+    assert.equal(previous, undefined, `screen registry: '${screen}' and '${previous}' both render the label '${label}'`);
+    byLabel.set(label, screen);
+  }
+}
+setUiLocale('zh-Hant');
+
 console.log('PASS: frontend regression guards passed.');
