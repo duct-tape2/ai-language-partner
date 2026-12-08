@@ -119,4 +119,12 @@ for (const label of forbiddenSettingsLabels) {
   assert.equal(settingsSource.includes(label), false, `Hardcoded Settings label still present: ${label}`);
 }
 
+// Korean UI chrome keeps one speech level (해요체) and one word for "voice"
+// (목소리, as the gallery and persona labels use) - issue #18.
+const koVoice = loadTsModule('src/i18n.ts');
+koVoice.setUiLocale('ko');
+assert.equal(koVoice.STRINGS.settings.basicVoices, '기본 목소리', 'voice terminology must stay 목소리');
+assert.equal(koVoice.STRINGS.settings.premiumVoices, '프리미엄 목소리 사용 가능', 'voice terminology must stay 목소리');
+assert.doesNotMatch(koVoice.STRINGS.onboarding.demoNotice, /니다[.。]?$/, 'UI notices must stay in the 해요체 band');
+
 console.log('PASS: frontend regression guards passed.');
