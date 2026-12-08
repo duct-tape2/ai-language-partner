@@ -119,4 +119,11 @@ for (const label of forbiddenSettingsLabels) {
   assert.equal(settingsSource.includes(label), false, `Hardcoded Settings label still present: ${label}`);
 }
 
+// Voice Gallery cards must keep handling long Korean/Japanese voice names on
+// narrow screens: the card checks the window width and falls back to a column
+// instead of squeezing the name and the play label onto one row (#39).
+const voiceGallerySource = readFileSync(join(root, 'src/screens/VoiceGalleryScreen.tsx'), 'utf8');
+assert.ok(voiceGallerySource.includes('useWindowDimensions'), 'VoiceGalleryScreen lost the narrow-screen width check');
+assert.ok(voiceGallerySource.includes("narrow ? 'column' : 'row'"), 'VoiceGalleryScreen lost the narrow column fallback');
+
 console.log('PASS: frontend regression guards passed.');

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, Text, useWindowDimensions, View } from 'react-native';
 import { useTheme } from '../ThemeContext';
 import { STRINGS } from '../i18n';
 import { personaColor } from '../personaStyle';
@@ -13,6 +13,11 @@ const PREVIEW_LINE = 'こんにちは。今日も一緒に話しましょう。'
 
 export function VoiceGalleryScreen({ app }: { app: AppController }) {
   const { theme } = useTheme();
+  // Long Korean/Japanese voice names have no break opportunities, so the card
+  // drops to a column below 380pt instead of squeezing the name and the play
+  // label onto one row (#39).
+  const { width } = useWindowDimensions();
+  const narrow = width < 380;
   const [voices, setVoices] = React.useState<VoiceCatalogItem[]>([]);
   const [loading, setLoading] = React.useState(true);
   const [filter, setFilter] = React.useState<string>('all');
@@ -115,14 +120,31 @@ export function VoiceGalleryScreen({ app }: { app: AppController }) {
               <Fade key={v.voiceId} delay={Math.min(200, 60 + i * 10)}>
                 <Pressable onPress={() => playSample(v)} accessibilityRole="button">
                   <Card style={active ? { borderColor: theme.colors.accent, borderWidth: 1.5 } : undefined}>
-                    <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                      <View style={{ flex: 1 }}>
-                        <Text style={{ fontSize: 16, fontWeight: '800', color: theme.colors.text }}>
+                    <View
+                      style={{
+                        flexDirection: narrow ? 'column' : 'row',
+                        alignItems: narrow ? 'flex-start' : 'center',
+                      }}
+                    >
+                      <View style={{ flex: 1, minWidth: 0 }}>
+                        <Text
+                          numberOfLines={2}
+                          accessibilityLabel={`${v.characterName} · ${v.styleName}`}
+                          style={{ fontSize: 16, fontWeight: '800', color: theme.colors.text }}
+                        >
                           {v.characterName} · {v.styleName}
                         </Text>
                         <Muted>{v.creditText}</Muted>
                       </View>
-                      <Text style={{ fontSize: 15, color: theme.colors.accentDark, fontWeight: '700' }}>
+                      <Text
+                        style={{
+                          fontSize: 15,
+                          color: theme.colors.accentDark,
+                          fontWeight: '700',
+                          flexShrink: 0,
+                          marginTop: narrow ? 6 : 0,
+                        }}
+                      >
                         {active ? STRINGS.voiceGallery.playing : STRINGS.voiceGallery.play}
                       </Text>
                     </View>
