@@ -14,7 +14,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_01",
           "assistantLineId": "yui_greetings_intro_n5_a01",
-          "assistantText": "まずは自然にあいさつしましょう。 いっしょに言ってみよ。",
+          "assistantText": "まずは自然にあいさつしましょう。 いっしょに言ってみましょう。",
           "assistantKo": "먼저 자연스럽게 인사해요.",
           "choices": [
             {
@@ -34,7 +34,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_02",
           "assistantLineId": "yui_greetings_intro_n5_a02",
-          "assistantText": "名前を短く言ってみましょう。 いっしょに言ってみよ。",
+          "assistantText": "名前を短く言ってみましょう。 いっしょに言ってみましょう。",
           "assistantKo": "이름을 짧게 말해요.",
           "choices": [
             {
@@ -54,7 +54,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_03",
           "assistantLineId": "yui_greetings_intro_n5_a03",
-          "assistantText": "出身も一言で言えます。 いっしょに言ってみよ。",
+          "assistantText": "出身も一言で言えます。 いっしょに言ってみましょう。",
           "assistantKo": "출신도 한마디로 말할 수 있어요.",
           "choices": [
             {
@@ -74,7 +74,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_04",
           "assistantLineId": "yui_greetings_intro_n5_a04",
-          "assistantText": "勉強していることを伝えましょう。 いっしょに言ってみよ。",
+          "assistantText": "勉強していることを伝えましょう。 いっしょに言ってみましょう。",
           "assistantKo": "공부 중이라는 말을 전해요.",
           "choices": [
             {
@@ -94,7 +94,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_05",
           "assistantLineId": "yui_greetings_intro_n5_a05",
-          "assistantText": "相手に会えてうれしい気持ちを足します。 いっしょに言ってみよ。",
+          "assistantText": "相手に会えてうれしい気持ちを足します。 いっしょに言ってみましょう。",
           "assistantKo": "만나서 반가운 마음을 더해요.",
           "choices": [
             {
@@ -114,7 +114,7 @@
         {
           "nodeId": "yui_greetings_intro_n5_node_06",
           "assistantLineId": "yui_greetings_intro_n5_a06",
-          "assistantText": "最後はやわらかく締めましょう。 いっしょに言ってみよ。",
+          "assistantText": "最後はやわらかく締めましょう。 いっしょに言ってみましょう。",
           "assistantKo": "마지막은 부드럽게 마무리해요.",
           "choices": [
             {
@@ -144,7 +144,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_01",
           "assistantLineId": "yui_greetings_intro_n4_a01",
-          "assistantText": "自己紹介に理由を一つ足しましょう。 いっしょに言ってみよ。",
+          "assistantText": "自己紹介に理由を一つ足しましょう。 いっしょに言ってみましょう。",
           "assistantKo": "자기소개에 이유를 하나 더해요.",
           "choices": [
             {
@@ -164,7 +164,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_02",
           "assistantLineId": "yui_greetings_intro_n4_a02",
-          "assistantText": "最近の目標を言ってみましょう。 いっしょに言ってみよ。",
+          "assistantText": "最近の目標を言ってみましょう。 いっしょに言ってみましょう。",
           "assistantKo": "최근 목표를 말해요.",
           "choices": [
             {
@@ -184,7 +184,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_03",
           "assistantLineId": "yui_greetings_intro_n4_a03",
-          "assistantText": "相手にも質問を返します。 いっしょに言ってみよ。",
+          "assistantText": "相手にも質問を返します。 いっしょに言ってみましょう。",
           "assistantKo": "상대에게도 질문을 돌려줘요.",
           "choices": [
             {
@@ -204,7 +204,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_04",
           "assistantLineId": "yui_greetings_intro_n4_a04",
-          "assistantText": "少しくだけた言い方も試します。 いっしょに言ってみよ。",
+          "assistantText": "少しくだけた言い方も試します。 いっしょに言ってみましょう。",
           "assistantKo": "조금 편한 말투도 시도해요.",
           "choices": [
             {
@@ -224,7 +224,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_05",
           "assistantLineId": "yui_greetings_intro_n4_a05",
-          "assistantText": "会話を続けたい意思を出します。 いっしょに言ってみよ。",
+          "assistantText": "会話を続けたい意思を出します。 いっしょに言ってみましょう。",
           "assistantKo": "대화를 이어가고 싶다는 뜻을 말해요.",
           "choices": [
             {
@@ -244,7 +244,7 @@
         {
           "nodeId": "yui_greetings_intro_n4_node_06",
           "assistantLineId": "yui_greetings_intro_n4_a06",
-          "assistantText": "丁寧に締めます。 いっしょに言ってみよ。",
+          "assistantText": "丁寧に締めます。 いっしょに言ってみましょう。",
           "assistantKo": "정중하게 마무리해요.",
           "choices": [
             {
@@ -274,7 +274,7 @@
         {
           "nodeId": "yui_today_n5_node_01",
           "assistantLineId": "yui_today_n5_a01",
-          "assistantText": "今日の気分から言ってみましょう。 いっしょに言ってみよ。",
+          "assistantText": "今日の気分から言ってみましょう。 いっしょに言ってみましょう。",
           "assistantKo": "오늘 기분부터 말해요.",
           "choices": [
             {
@@ -294,7 +294,7 @@
         {
           "nodeId": "yui_today_n5_node_02",
           "assistantLineId": "yui_today_n5_a02",
-          "assistantText": "したことを一つ足します。 いっしょに言ってみよ。",
+          "assistantText": "したことを一つ足します。 いっしょに言ってみましょう。",
           "assistantKo": "한 일을 하나 더해요.",
           "choices": [
             {
@@ -314,7 +314,7 @@
         {
           "nodeId": "yui_today_n5_node_03",
           "assistantLineId": "yui_today_n5_a03",
-          "assistantText": "場所も言えます。 いっしょに言ってみよ。",
+          "assistantText": "場所も言えます。 いっしょに言ってみましょう。",
           "assistantKo": "장소도 말할 수 있어요.",
           "choices": [
             {
@@ -334,7 +334,7 @@
         {
           "nodeId": "yui_today_n5_node_04",
           "assistantLineId": "yui_today_n5_a04",
-          "assistantText": "人と会ったかを話します。 いっしょに言ってみよ。",
+          "assistantText": "人と会ったかを話します。 いっしょに言ってみましょう。",
           "assistantKo": "사람을 만났는지 말해요.",
           "choices": [
             {
@@ -354,7 +354,7 @@
         {
           "nodeId": "yui_today_n5_node_05",
           "assistantLineId": "yui_today_n5_a05",
-          "assistantText": "今の状態を短く言います。 いっしょに言ってみよ。",
+          "assistantText": "今の状態を短く言います。 いっしょに言ってみましょう。",
           "assistantKo": "지금 상태를 짧게 말해요.",
           "choices": [
             {
@@ -374,7 +374,7 @@
         {
           "nodeId": "yui_today_n5_node_06",
           "assistantLineId": "yui_today_n5_a06",
-          "assistantText": "明日の予定で締めます。 いっしょに言ってみよ。",
+          "assistantText": "明日の予定で締めます。 いっしょに言ってみましょう。",
           "assistantKo": "내일 일정으로 마무리해요.",
           "choices": [
             {
@@ -404,7 +404,7 @@
         {
           "nodeId": "yui_today_n4_node_01",
           "assistantLineId": "yui_today_n4_a01",
-          "assistantText": "理由をつけて一文にしましょう。 いっしょに言ってみよ。",
+          "assistantText": "理由をつけて一文にしましょう。 いっしょに言ってみましょう。",
           "assistantKo": "이유를 붙여 한 문장으로 만들어요.",
           "choices": [
             {
@@ -424,7 +424,7 @@
         {
           "nodeId": "yui_today_n4_node_02",
           "assistantLineId": "yui_today_n4_a02",
-          "assistantText": "時間の流れを入れます。 いっしょに言ってみよ。",
+          "assistantText": "時間の流れを入れます。 いっしょに言ってみましょう。",
           "assistantKo": "시간 흐름을 넣어요.",
           "choices": [
             {
@@ -444,7 +444,7 @@
         {
           "nodeId": "yui_today_n4_node_03",
           "assistantLineId": "yui_today_n4_a03",
-          "assistantText": "気持ちをもう少し自然にします。 いっしょに言ってみよ。",
+          "assistantText": "気持ちをもう少し自然にします。 いっしょに言ってみましょう。",
           "assistantKo": "감정을 조금 더 자연스럽게 말해요.",
           "choices": [
             {
@@ -464,7 +464,7 @@
         {
           "nodeId": "yui_today_n4_node_04",
           "assistantLineId": "yui_today_n4_a04",
-          "assistantText": "相手に聞き返します。 いっしょに言ってみよ。",
+          "assistantText": "相手に聞き返します。 いっしょに言ってみましょう。",
           "assistantKo": "상대에게 되물어요.",
           "choices": [
             {
@@ -484,7 +484,7 @@
         {
           "nodeId": "yui_today_n4_node_05",
           "assistantLineId": "yui_today_n4_a05",
-          "assistantText": "次の行動を言います。 いっしょに言ってみよ。",
+          "assistantText": "次の行動を言います。 いっしょに言ってみましょう。",
           "assistantKo": "다음 행동을 말해요.",
           "choices": [
             {
@@ -504,7 +504,7 @@
         {
           "nodeId": "yui_today_n4_node_06",
           "assistantLineId": "yui_today_n4_a06",
-          "assistantText": "自然な締めの一言です。 いっしょに言ってみよ。",
+          "assistantText": "自然な締めの一言です。 いっしょに言ってみましょう。",
           "assistantKo": "자연스러운 마무리 한마디예요.",
           "choices": [
             {
@@ -534,7 +534,7 @@
         {
           "nodeId": "yui_food_order_n5_node_01",
           "assistantLineId": "yui_food_order_n5_a01",
-          "assistantText": "店員さんに注文してみましょう。 いっしょに言ってみよ。",
+          "assistantText": "店員さんに注文してみましょう。 いっしょに言ってみましょう。",
           "assistantKo": "점원에게 주문해요.",
           "choices": [
             {
@@ -554,7 +554,7 @@
         {
           "nodeId": "yui_food_order_n5_node_02",
           "assistantLineId": "yui_food_order_n5_a02",
-          "assistantText": "飲み物も頼めます。 いっしょに言ってみよ。",
+          "assistantText": "飲み物も頼めます。 いっしょに言ってみましょう。",
           "assistantKo": "음료도 부탁할 수 있어요.",
           "choices": [
             {
@@ -574,7 +574,7 @@
         {
           "nodeId": "yui_food_order_n5_node_03",
           "assistantLineId": "yui_food_order_n5_a03",
-          "assistantText": "数を言います。 いっしょに言ってみよ。",
+          "assistantText": "数を言います。 いっしょに言ってみましょう。",
           "assistantKo": "수량을 말해요.",
           "choices": [
             {
@@ -594,7 +594,7 @@
         {
           "nodeId": "yui_food_order_n5_node_04",
           "assistantLineId": "yui_food_order_n5_a04",
-          "assistantText": "苦手な味を伝えます。 いっしょに言ってみよ。",
+          "assistantText": "苦手な味を伝えます。 いっしょに言ってみましょう。",
           "assistantKo": "싫어하는 맛을 전해요.",
           "choices": [
             {
@@ -614,7 +614,7 @@
         {
           "nodeId": "yui_food_order_n5_node_05",
           "assistantLineId": "yui_food_order_n5_a05",
-          "assistantText": "おすすめを聞きます。 いっしょに言ってみよ。",
+          "assistantText": "おすすめを聞きます。 いっしょに言ってみましょう。",
           "assistantKo": "추천을 물어요.",
           "choices": [
             {
@@ -634,7 +634,7 @@
         {
           "nodeId": "yui_food_order_n5_node_06",
           "assistantLineId": "yui_food_order_n5_a06",
-          "assistantText": "会計で締めます。 いっしょに言ってみよ。",
+          "assistantText": "会計で締めます。 いっしょに言ってみましょう。",
           "assistantKo": "계산으로 마무리해요.",
           "choices": [
             {
@@ -664,7 +664,7 @@
         {
           "nodeId": "yui_food_order_n4_node_01",
           "assistantLineId": "yui_food_order_n4_a01",
-          "assistantText": "丁寧に注文を始めます。 いっしょに言ってみよ。",
+          "assistantText": "丁寧に注文を始めます。 いっしょに言ってみましょう。",
           "assistantKo": "정중하게 주문을 시작해요.",
           "choices": [
             {
@@ -684,7 +684,7 @@
         {
           "nodeId": "yui_food_order_n4_node_02",
           "assistantLineId": "yui_food_order_n4_a02",
-          "assistantText": "条件をつけます。 いっしょに言ってみよ。",
+          "assistantText": "条件をつけます。 いっしょに言ってみましょう。",
           "assistantKo": "조건을 붙여요.",
           "choices": [
             {
@@ -704,7 +704,7 @@
         {
           "nodeId": "yui_food_order_n4_node_03",
           "assistantLineId": "yui_food_order_n4_a03",
-          "assistantText": "アレルギーを伝えます。 いっしょに言ってみよ。",
+          "assistantText": "アレルギーを伝えます。 いっしょに言ってみましょう。",
           "assistantKo": "알레르기를 전해요.",
           "choices": [
             {
@@ -724,7 +724,7 @@
         {
           "nodeId": "yui_food_order_n4_node_04",
           "assistantLineId": "yui_food_order_n4_a04",
-          "assistantText": "待ち時間を聞きます。 いっしょに言ってみよ。",
+          "assistantText": "待ち時間を聞きます。 いっしょに言ってみましょう。",
           "assistantKo": "대기 시간을 물어요.",
           "choices": [
             {
@@ -744,7 +744,7 @@
         {
           "nodeId": "yui_food_order_n4_node_05",
           "assistantLineId": "yui_food_order_n4_a05",
-          "assistantText": "味の感想を言います。 いっしょに言ってみよ。",
+          "assistantText": "味の感想を言います。 いっしょに言ってみましょう。",
           "assistantKo": "맛 감상을 말해요.",
           "choices": [
             {
@@ -764,7 +764,7 @@
         {
           "nodeId": "yui_food_order_n4_node_06",
           "assistantLineId": "yui_food_order_n4_a06",
-          "assistantText": "持ち帰りを頼みます。 いっしょに言ってみよ。",
+          "assistantText": "持ち帰りを頼みます。 いっしょに言ってみましょう。",
           "assistantKo": "포장을 부탁해요.",
           "choices": [
             {
@@ -794,7 +794,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_01",
           "assistantLineId": "yui_hobbies_n5_a01",
-          "assistantText": "好きなことを言ってみましょう。 いっしょに言ってみよ。",
+          "assistantText": "好きなことを言ってみましょう。 いっしょに言ってみましょう。",
           "assistantKo": "좋아하는 것을 말해요.",
           "choices": [
             {
@@ -814,7 +814,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_02",
           "assistantLineId": "yui_hobbies_n5_a02",
-          "assistantText": "よくすることを言います。 いっしょに言ってみよ。",
+          "assistantText": "よくすることを言います。 いっしょに言ってみましょう。",
           "assistantKo": "자주 하는 것을 말해요.",
           "choices": [
             {
@@ -834,7 +834,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_03",
           "assistantLineId": "yui_hobbies_n5_a03",
-          "assistantText": "週末の行動です。 いっしょに言ってみよ。",
+          "assistantText": "週末の行動です。 いっしょに言ってみましょう。",
           "assistantKo": "주말 행동이에요.",
           "choices": [
             {
@@ -854,7 +854,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_04",
           "assistantLineId": "yui_hobbies_n5_a04",
-          "assistantText": "頻度を足します。 いっしょに言ってみよ。",
+          "assistantText": "頻度を足します。 いっしょに言ってみましょう。",
           "assistantKo": "빈도를 더해요.",
           "choices": [
             {
@@ -874,7 +874,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_05",
           "assistantLineId": "yui_hobbies_n5_a05",
-          "assistantText": "相手にも聞きます。 いっしょに言ってみよ。",
+          "assistantText": "相手にも聞きます。 いっしょに言ってみましょう。",
           "assistantKo": "상대에게도 물어요.",
           "choices": [
             {
@@ -894,7 +894,7 @@
         {
           "nodeId": "yui_hobbies_n5_node_06",
           "assistantLineId": "yui_hobbies_n5_a06",
-          "assistantText": "一緒にする提案です。 いっしょに言ってみよ。",
+          "assistantText": "一緒にする提案です。 いっしょに言ってみましょう。",
           "assistantKo": "같이 하자는 제안이에요.",
           "choices": [
             {
@@ -924,7 +924,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_01",
           "assistantLineId": "yui_hobbies_n4_a01",
-          "assistantText": "理由をつけて話します。 いっしょに言ってみよ。",
+          "assistantText": "理由をつけて話します。 いっしょに言ってみましょう。",
           "assistantKo": "이유를 붙여 말해요.",
           "choices": [
             {
@@ -944,7 +944,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_02",
           "assistantLineId": "yui_hobbies_n4_a02",
-          "assistantText": "最近はまっていることです。 いっしょに言ってみよ。",
+          "assistantText": "最近はまっていることです。 いっしょに言ってみましょう。",
           "assistantKo": "요즘 빠진 것을 말해요.",
           "choices": [
             {
@@ -964,7 +964,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_03",
           "assistantLineId": "yui_hobbies_n4_a03",
-          "assistantText": "経験を言います。 いっしょに言ってみよ。",
+          "assistantText": "経験を言います。 いっしょに言ってみましょう。",
           "assistantKo": "경험을 말해요.",
           "choices": [
             {
@@ -984,7 +984,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_04",
           "assistantLineId": "yui_hobbies_n4_a04",
-          "assistantText": "好みを比べます。 いっしょに言ってみよ。",
+          "assistantText": "好みを比べます。 いっしょに言ってみましょう。",
           "assistantKo": "취향을 비교해요.",
           "choices": [
             {
@@ -1004,7 +1004,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_05",
           "assistantLineId": "yui_hobbies_n4_a05",
-          "assistantText": "おすすめを求めます。 いっしょに言ってみよ。",
+          "assistantText": "おすすめを求めます。 いっしょに言ってみましょう。",
           "assistantKo": "추천을 구해요.",
           "choices": [
             {
@@ -1024,7 +1024,7 @@
         {
           "nodeId": "yui_hobbies_n4_node_06",
           "assistantLineId": "yui_hobbies_n4_a06",
-          "assistantText": "次の約束につなげます。 いっしょに言ってみよ。",
+          "assistantText": "次の約束につなげます。 いっしょに言ってみましょう。",
           "assistantKo": "다음 약속으로 이어요.",
           "choices": [
             {
@@ -1054,7 +1054,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_01",
           "assistantLineId": "yui_weather_seasons_n5_a01",
-          "assistantText": "今日の天気を言います。 いっしょに言ってみよ。",
+          "assistantText": "今日の天気を言います。 いっしょに言ってみましょう。",
           "assistantKo": "오늘 날씨를 말해요.",
           "choices": [
             {
@@ -1074,7 +1074,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_02",
           "assistantLineId": "yui_weather_seasons_n5_a02",
-          "assistantText": "雨や雪も言えます。 いっしょに言ってみよ。",
+          "assistantText": "雨や雪も言えます。 いっしょに言ってみましょう。",
           "assistantKo": "비와 눈도 말할 수 있어요.",
           "choices": [
             {
@@ -1094,7 +1094,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_03",
           "assistantLineId": "yui_weather_seasons_n5_a03",
-          "assistantText": "好きな季節です。 いっしょに言ってみよ。",
+          "assistantText": "好きな季節です。 いっしょに言ってみましょう。",
           "assistantKo": "좋아하는 계절이에요.",
           "choices": [
             {
@@ -1114,7 +1114,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_04",
           "assistantLineId": "yui_weather_seasons_n5_a04",
-          "assistantText": "苦手な季節です。 いっしょに言ってみよ。",
+          "assistantText": "苦手な季節です。 いっしょに言ってみましょう。",
           "assistantKo": "어려운 계절이에요.",
           "choices": [
             {
@@ -1134,7 +1134,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_05",
           "assistantLineId": "yui_weather_seasons_n5_a05",
-          "assistantText": "服装を話します。 いっしょに言ってみよ。",
+          "assistantText": "服装を話します。 いっしょに言ってみましょう。",
           "assistantKo": "옷차림을 말해요.",
           "choices": [
             {
@@ -1154,7 +1154,7 @@
         {
           "nodeId": "yui_weather_seasons_n5_node_06",
           "assistantLineId": "yui_weather_seasons_n5_a06",
-          "assistantText": "明日の天気を聞きます。 いっしょに言ってみよ。",
+          "assistantText": "明日の天気を聞きます。 いっしょに言ってみましょう。",
           "assistantKo": "내일 날씨를 물어요.",
           "choices": [
             {
@@ -1184,7 +1184,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_01",
           "assistantLineId": "yui_weather_seasons_n4_a01",
-          "assistantText": "体感を自然に言います。 いっしょに言ってみよ。",
+          "assistantText": "体感を自然に言います。 いっしょに言ってみましょう。",
           "assistantKo": "체감 날씨를 자연스럽게 말해요.",
           "choices": [
             {
@@ -1204,7 +1204,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_02",
           "assistantLineId": "yui_weather_seasons_n4_a02",
-          "assistantText": "予定との関係を話します。 いっしょに言ってみよ。",
+          "assistantText": "予定との関係を話します。 いっしょに言ってみましょう。",
           "assistantKo": "일정과의 관계를 말해요.",
           "choices": [
             {
@@ -1224,7 +1224,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_03",
           "assistantLineId": "yui_weather_seasons_n4_a03",
-          "assistantText": "季節の好みを詳しくします。 いっしょに言ってみよ。",
+          "assistantText": "季節の好みを詳しくします。 いっしょに言ってみましょう。",
           "assistantKo": "계절 취향을 자세히 말해요.",
           "choices": [
             {
@@ -1244,7 +1244,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_04",
           "assistantLineId": "yui_weather_seasons_n4_a04",
-          "assistantText": "注意を伝えます。 いっしょに言ってみよ。",
+          "assistantText": "注意を伝えます。 いっしょに言ってみましょう。",
           "assistantKo": "주의를 전해요.",
           "choices": [
             {
@@ -1264,7 +1264,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_05",
           "assistantLineId": "yui_weather_seasons_n4_a05",
-          "assistantText": "相手の地域を聞きます。 いっしょに言ってみよ。",
+          "assistantText": "相手の地域を聞きます。 いっしょに言ってみましょう。",
           "assistantKo": "상대 지역을 물어요.",
           "choices": [
             {
@@ -1284,7 +1284,7 @@
         {
           "nodeId": "yui_weather_seasons_n4_node_06",
           "assistantLineId": "yui_weather_seasons_n4_a06",
-          "assistantText": "自然な感想で締めます。 いっしょに言ってみよ。",
+          "assistantText": "自然な感想で締めます。 いっしょに言ってみましょう。",
           "assistantKo": "자연스러운 감상으로 마무리해요.",
           "choices": [
             {
